@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "title": "Hubert Reeves entre les lignes",
+  "date": "2026-12-05",
+  "files": [
+    {
+      "filename": "Hubert-Reeves-LaTeX.zip",
+      "bytes": 51708449,
+      "sha256": "111f95f257a5181ddd26fce11f4bb433cb73d884323ce4df880da90929f550be",
+      "library_version": "5"
+    },
+    {
+      "filename": "Hubert-Reeves-Projet-video.zip",
+      "bytes": 143934786,
+      "sha256": "e0c86f8860e038b66d92e10ed273f782776662cf7b3da7e3792ce56fd2283ce0",
+      "library_version": "1"
+    }
+  ],
+  "primary_archive": "Hubert-Reeves-Projet-video.zip",
+  "entrypoint": "montage.py"
+}
